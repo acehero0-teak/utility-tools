@@ -1,0 +1,26 @@
+# 계산기 도구 사이트 (https://tools.netgreatest.com)
+
+> 생활·금융·건축 계산기 및 자가진단 도구 모음
+
+## 주요 페이지
+- https://tools.netgreatest.com/about.html
+- https://tools.netgreatest.com/caulking.html
+- https://tools.netgreatest.com/condensation.html
+- https://tools.netgreatest.com/defect-check.html
+- https://tools.netgreatest.com/hidden-money.html
+- https://tools.netgreatest.com/image-resize.html
+- https://tools.netgreatest.com/
+- https://tools.netgreatest.com/loan-interest.html
+- https://tools.netgreatest.com/margin.html
+- https://tools.netgreatest.com/mortar.html
+- https://tools.netgreatest.com/paint.html
+- https://tools.netgreatest.com/privacy.html
+- https://tools.netgreatest.com/progress.html
+- https://tools.netgreatest.com/pyeong.html
+- https://tools.netgreatest.com/salary.html
+- https://tools.netgreatest.com/tax-33.html
+- https://tools.netgreatest.com/text-counter.html
+- https://tools.netgreatest.com/tile-wallpaper.html
+- https://tools.netgreatest.com/vat.html
+- https://tools.netgreatest.com/waterproof.html
+- https://tools.netgreatest.com/workdays.html
